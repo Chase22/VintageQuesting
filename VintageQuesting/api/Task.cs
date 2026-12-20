@@ -19,6 +19,12 @@ namespace VintageQuesting.api
         public abstract string Name { get; set; }
         
         public abstract bool Completed { get; }
+
+        /// <summary>
+        /// Return a new task object of the same type, using the existing
+        /// object as a template.
+        /// </summary>
+        public abstract TaskBase Copy();
     }
 
     public abstract class Task<T> : TaskBase
